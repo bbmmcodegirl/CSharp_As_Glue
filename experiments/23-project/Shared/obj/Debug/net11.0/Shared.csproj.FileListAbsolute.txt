@@ -1,0 +1,12 @@
+C:\data\melb.NET\2026-12-01-talk5-filebasedapps\.NetConfAfterparty2026-FileBasedAppsAndUnions\experiments\23-project\Shared\bin\Debug\net11.0\Shared.deps.json
+C:\data\melb.NET\2026-12-01-talk5-filebasedapps\.NetConfAfterparty2026-FileBasedAppsAndUnions\experiments\23-project\Shared\bin\Debug\net11.0\Shared.dll
+C:\data\melb.NET\2026-12-01-talk5-filebasedapps\.NetConfAfterparty2026-FileBasedAppsAndUnions\experiments\23-project\Shared\bin\Debug\net11.0\Shared.pdb
+C:\data\melb.NET\2026-12-01-talk5-filebasedapps\.NetConfAfterparty2026-FileBasedAppsAndUnions\experiments\23-project\Shared\obj\Debug\net11.0\Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\data\melb.NET\2026-12-01-talk5-filebasedapps\.NetConfAfterparty2026-FileBasedAppsAndUnions\experiments\23-project\Shared\obj\Debug\net11.0\Shared.AssemblyInfoInputs.cache
+C:\data\melb.NET\2026-12-01-talk5-filebasedapps\.NetConfAfterparty2026-FileBasedAppsAndUnions\experiments\23-project\Shared\obj\Debug\net11.0\Shared.AssemblyInfo.cs
+C:\data\melb.NET\2026-12-01-talk5-filebasedapps\.NetConfAfterparty2026-FileBasedAppsAndUnions\experiments\23-project\Shared\obj\Debug\net11.0\Shared.csproj.CoreCompileInputs.cache
+C:\data\melb.NET\2026-12-01-talk5-filebasedapps\.NetConfAfterparty2026-FileBasedAppsAndUnions\experiments\23-project\Shared\obj\Debug\net11.0\Shared.dll
+C:\data\melb.NET\2026-12-01-talk5-filebasedapps\.NetConfAfterparty2026-FileBasedAppsAndUnions\experiments\23-project\Shared\obj\Debug\net11.0\refint\Shared.dll
+C:\data\melb.NET\2026-12-01-talk5-filebasedapps\.NetConfAfterparty2026-FileBasedAppsAndUnions\experiments\23-project\Shared\obj\Debug\net11.0\Shared.pdb
+C:\data\melb.NET\2026-12-01-talk5-filebasedapps\.NetConfAfterparty2026-FileBasedAppsAndUnions\experiments\23-project\Shared\obj\Debug\net11.0\ref\Shared.dll
+C:\data\melb.NET\2026-12-01-talk5-filebasedapps\.NetConfAfterparty2026-FileBasedAppsAndUnions\experiments\23-project\Shared\obj\Debug\net11.0\Shared.csproj.Up2Date

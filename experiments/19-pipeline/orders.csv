@@ -1,0 +1,9 @@
+date,customer,product,amount
+2026-11-02,Contoso,Widget,120.00
+2026-11-03,Fabrikam,Gadget,75.50
+2026-11-05,Contoso,Gadget,80.00
+2026-11-08,Northwind,Widget,240.00
+2026-11-12,Fabrikam,Widget,60.00
+2026-11-15,Contoso,Gizmo,35.25
+2026-11-20,Northwind,Gizmo,99.90
+2026-11-27,Fabrikam,Gadget,150.00
