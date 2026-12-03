@@ -393,6 +393,6 @@ Why care about new language features? Decide for yourself.
 
 ## Try it yourself
 
-All examples from the talk: [CSharp_As_Glue/experiments at main · bbmmcodegirl/CSharp_As_Glue](https://github.com/bbmmcodegirl/CSharp_As_Glue/tree/main/experiments)
+All examples from the talk: [experiments](https://github.com/bbmmcodegirl/CSharp_As_Glue/tree/main/experiments)
 
 You need the .NET 11 SDK. Every folder is one experiment; the README in the folder says what to run and what to look for.
